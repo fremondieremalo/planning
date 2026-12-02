@@ -18,7 +18,7 @@
       "importance": "extreme",
       "description": "Modif : \ndans drawable : rouge, vert, jaune\nactivity_questionnaire.xml, questionnaire.java\nactivity_accueil, accueil.java",
       "date": "2026-12-02",
-      "done": false,
+      "done": true,
       "createdAt": "2026-11-06T16:28:58.229Z"
     },
     {
@@ -442,28 +442,6 @@
       "createdAt": "2026-11-20T09:18:43.440Z"
     },
     {
-      "id": "2026-11-25|etirements",
-      "planKey": "2026-11-25|etirements",
-      "title": "Étirements",
-      "category": "etirements",
-      "description": "",
-      "date": "2026-11-25",
-      "importance": null,
-      "done": false,
-      "createdAt": "2026-11-25"
-    },
-    {
-      "id": "2026-11-26|etirements",
-      "planKey": "2026-11-26|etirements",
-      "title": "Étirements",
-      "category": "etirements",
-      "description": "",
-      "date": "2026-11-26",
-      "importance": null,
-      "done": false,
-      "createdAt": "2026-11-26"
-    },
-    {
       "id": "b66b0598-1cef-4452-b966-da13e940402e",
       "title": "Séance Upper",
       "category": "muscu",
@@ -474,17 +452,6 @@
       "createdAt": "2026-11-22T07:59:55.865Z"
     },
     {
-      "id": "2026-11-27|etirements",
-      "planKey": "2026-11-27|etirements",
-      "title": "Étirements",
-      "category": "etirements",
-      "description": "",
-      "date": "2026-11-27",
-      "importance": null,
-      "done": false,
-      "createdAt": "2026-11-27"
-    },
-    {
       "id": "ce91ac62-faa8-4dd1-90ae-c68644869c8e",
       "title": "Présentation TP1 et TP2",
       "category": "ecole",
@@ -493,17 +460,6 @@
       "date": "2026-11-25",
       "done": true,
       "createdAt": "2026-11-23T06:38:38.209Z"
-    },
-    {
-      "id": "2026-11-28|etirements",
-      "planKey": "2026-11-28|etirements",
-      "title": "Étirements",
-      "category": "etirements",
-      "description": "",
-      "date": "2026-11-28",
-      "importance": null,
-      "done": true,
-      "createdAt": "2026-11-28"
     },
     {
       "id": "2026-11-29|etirements",
@@ -718,6 +674,50 @@
       "date": "2026-11-29",
       "done": true,
       "createdAt": "2026-11-28T07:54:59.517Z"
+    },
+    {
+      "id": "2026-12-03|etirements",
+      "planKey": "2026-12-03|etirements",
+      "title": "Étirements",
+      "category": "etirements",
+      "description": "",
+      "date": "2026-12-03",
+      "importance": null,
+      "done": false,
+      "createdAt": "2026-12-03"
+    },
+    {
+      "id": "2026-12-04|etirements",
+      "planKey": "2026-12-04|etirements",
+      "title": "Étirements",
+      "category": "etirements",
+      "description": "",
+      "date": "2026-12-04",
+      "importance": null,
+      "done": false,
+      "createdAt": "2026-12-04"
+    },
+    {
+      "id": "2026-12-05|etirements",
+      "planKey": "2026-12-05|etirements",
+      "title": "Étirements",
+      "category": "etirements",
+      "description": "",
+      "date": "2026-12-05",
+      "importance": null,
+      "done": false,
+      "createdAt": "2026-12-05"
+    },
+    {
+      "id": "2026-12-06|etirements",
+      "planKey": "2026-12-06|etirements",
+      "title": "Étirements",
+      "category": "etirements",
+      "description": "",
+      "date": "2026-12-06",
+      "importance": null,
+      "done": false,
+      "createdAt": "2026-12-06"
     }
   ],
   "skipped": [],
