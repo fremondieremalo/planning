@@ -778,6 +778,16 @@
       "date": "2026-12-07",
       "done": false,
       "createdAt": "2026-12-03T09:27:59.014Z"
+    },
+    {
+      "id": "0bc379f5-bc4f-4cfd-ad3b-ef079e9347c3",
+      "title": "Data Engineering",
+      "category": "ecole",
+      "importance": "moyenne",
+      "description": "",
+      "date": "2026-12-09",
+      "done": false,
+      "createdAt": "2026-12-03T09:28:58.345Z"
     }
   ],
   "skipped": [],
