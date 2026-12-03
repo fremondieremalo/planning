@@ -28,7 +28,7 @@
       "importance": "extreme",
       "description": "",
       "date": "2026-12-07",
-      "done": false,
+      "done": true,
       "createdAt": "2026-11-06T16:29:56.734Z"
     },
     {
@@ -462,17 +462,6 @@
       "createdAt": "2026-11-23T06:38:38.209Z"
     },
     {
-      "id": "2026-11-29|etirements",
-      "planKey": "2026-11-29|etirements",
-      "title": "Étirements",
-      "category": "etirements",
-      "description": "",
-      "date": "2026-11-29",
-      "importance": null,
-      "done": false,
-      "createdAt": "2026-11-29"
-    },
-    {
       "id": "17895f6e-1ae8-4f81-90c1-c4d6fc18844a",
       "title": "Ethics & AI",
       "category": "ecole",
@@ -718,6 +707,17 @@
       "importance": null,
       "done": false,
       "createdAt": "2026-12-06"
+    },
+    {
+      "id": "2026-12-07|etirements",
+      "planKey": "2026-12-07|etirements",
+      "title": "Étirements",
+      "category": "etirements",
+      "description": "",
+      "date": "2026-12-07",
+      "importance": null,
+      "done": false,
+      "createdAt": "2026-12-07"
     }
   ],
   "skipped": [],
