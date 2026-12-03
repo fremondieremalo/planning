@@ -798,6 +798,16 @@
       "date": "2026-12-10",
       "done": false,
       "createdAt": "2026-12-03T09:50:16.717Z"
+    },
+    {
+      "id": "bfaca4d0-0906-4769-9df0-c682f1f9d1f6",
+      "title": "Projet Deep Learning",
+      "category": "ecole",
+      "importance": "moyenne",
+      "description": "",
+      "date": "2026-12-11",
+      "done": false,
+      "createdAt": "2026-12-03T09:50:41.979Z"
     }
   ],
   "skipped": [],
