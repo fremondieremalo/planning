@@ -788,6 +788,16 @@
       "date": "2026-12-09",
       "done": false,
       "createdAt": "2026-12-03T09:28:58.345Z"
+    },
+    {
+      "id": "5a8adb40-2286-44a8-9230-dfcdb777a18c",
+      "title": "Débat Ethics AI",
+      "category": "ecole",
+      "importance": "moyenne",
+      "description": "",
+      "date": "2026-12-10",
+      "done": false,
+      "createdAt": "2026-12-03T09:50:16.717Z"
     }
   ],
   "skipped": [],
