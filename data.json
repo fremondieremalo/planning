@@ -738,6 +738,16 @@
       "date": "2026-12-05",
       "done": false,
       "createdAt": "2026-12-03T08:41:01.015Z"
+    },
+    {
+      "id": "038f51a2-f75a-4cd2-b85f-11057971be12",
+      "title": "EF Dynamique 1h20",
+      "category": "course",
+      "importance": null,
+      "description": "",
+      "date": "2026-12-06",
+      "done": false,
+      "createdAt": "2026-12-03T08:41:12.550Z"
     }
   ],
   "skipped": [],
