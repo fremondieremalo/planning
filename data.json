@@ -768,6 +768,16 @@
       "date": "2026-12-05",
       "done": false,
       "createdAt": "2026-12-03T08:45:00.304Z"
+    },
+    {
+      "id": "ec947379-3871-4447-b759-85d790a4f79e",
+      "title": "Réviser Deep Learning",
+      "category": "ecole",
+      "importance": "moyenne",
+      "description": "",
+      "date": "2026-12-07",
+      "done": false,
+      "createdAt": "2026-12-03T09:27:59.014Z"
     }
   ],
   "skipped": [],
