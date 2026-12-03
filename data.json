@@ -758,6 +758,16 @@
       "date": "2026-12-03",
       "done": false,
       "createdAt": "2026-12-03T08:42:30.243Z"
+    },
+    {
+      "id": "f0142134-d41e-4494-a501-61d151888507",
+      "title": "Séance Upper",
+      "category": "muscu",
+      "importance": null,
+      "description": "Développé couché\nBi-set : rowing + tirage bûcheron\nBi-set : développé militaire + élévations latérales\nBi-set : curl pupitre + curl brachial\nBi-set : dips + lever altéré",
+      "date": "2026-12-05",
+      "done": false,
+      "createdAt": "2026-12-03T08:45:00.304Z"
     }
   ],
   "skipped": [],
