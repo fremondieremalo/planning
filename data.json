@@ -728,6 +728,16 @@
       "date": "2026-12-04",
       "done": false,
       "createdAt": "2026-12-03T08:40:13.923Z"
+    },
+    {
+      "id": "cf69fc3a-4695-44ed-a34d-a17a037cc50a",
+      "title": "EF Trql",
+      "category": "course",
+      "importance": null,
+      "description": "",
+      "date": "2026-12-05",
+      "done": false,
+      "createdAt": "2026-12-03T08:41:01.015Z"
     }
   ],
   "skipped": [],
