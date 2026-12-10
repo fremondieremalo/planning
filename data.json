@@ -818,6 +818,16 @@
       "date": "2026-12-14",
       "done": false,
       "createdAt": "2026-12-10T06:59:19.307Z"
+    },
+    {
+      "id": "1d47a79f-5fcb-4cd1-993e-2b8ec95e5026",
+      "title": "Oral RSE",
+      "category": "ecole",
+      "importance": "faible",
+      "description": "",
+      "date": "2026-12-14",
+      "done": false,
+      "createdAt": "2026-12-10T06:59:32.424Z"
     }
   ],
   "skipped": [],
