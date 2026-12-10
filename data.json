@@ -848,6 +848,16 @@
       "date": "2026-12-16",
       "done": false,
       "createdAt": "2026-12-10T07:00:52.562Z"
+    },
+    {
+      "id": "5a1df381-aa73-43b7-8d1f-c1d1f4e261b7",
+      "title": "Gestion Projet",
+      "category": "ecole",
+      "importance": "faible",
+      "description": "",
+      "date": "2026-12-16",
+      "done": false,
+      "createdAt": "2026-12-10T07:01:09.169Z"
     }
   ],
   "skipped": [],
