@@ -828,6 +828,16 @@
       "date": "2026-12-14",
       "done": false,
       "createdAt": "2026-12-10T06:59:32.424Z"
+    },
+    {
+      "id": "11180e9e-cffa-4a2d-a19a-e7e05aac5f12",
+      "title": "DevOps",
+      "category": "ecole",
+      "importance": "faible",
+      "description": "",
+      "date": "2026-12-16",
+      "done": false,
+      "createdAt": "2026-12-10T07:00:42.662Z"
     }
   ],
   "skipped": [],
