@@ -888,6 +888,16 @@
       "date": "2026-12-11",
       "done": false,
       "createdAt": "2026-12-11T12:19:48.516Z"
+    },
+    {
+      "id": "4a251348-0325-4e7c-be97-37b10ddec8f8",
+      "title": "Poubelles",
+      "category": "autres",
+      "importance": null,
+      "description": "",
+      "date": "2026-12-11",
+      "done": false,
+      "createdAt": "2026-12-11T12:19:57.301Z"
     }
   ],
   "skipped": [],
