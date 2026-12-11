@@ -908,6 +908,16 @@
       "date": "2026-12-12",
       "done": false,
       "createdAt": "2026-12-11T12:20:11.106Z"
+    },
+    {
+      "id": "00146b13-9e78-4dbd-a772-794ebdbb3612",
+      "title": "1h20 EF",
+      "category": "course",
+      "importance": null,
+      "description": "",
+      "date": "2026-12-13",
+      "done": false,
+      "createdAt": "2026-12-11T12:20:19.503Z"
     }
   ],
   "skipped": [],
