@@ -988,6 +988,16 @@
       "date": "2026-12-17",
       "done": false,
       "createdAt": "2026-12-14T12:24:32.435Z"
+    },
+    {
+      "id": "c9d8d745-5cb3-4c95-8cd0-d864f00577b4",
+      "title": "RSE",
+      "category": "ecole",
+      "importance": "faible",
+      "description": "",
+      "date": "2026-12-18",
+      "done": false,
+      "createdAt": "2026-12-14T12:24:51.354Z"
     }
   ],
   "skipped": [],
