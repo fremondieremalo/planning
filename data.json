@@ -938,6 +938,16 @@
       "date": "2026-12-16",
       "done": false,
       "createdAt": "2026-12-14T12:22:12.383Z"
+    },
+    {
+      "id": "e4da679d-4bd6-4392-8719-a7084a31a3fe",
+      "title": "3x2000 4'02-4'05",
+      "category": "course",
+      "importance": null,
+      "description": "",
+      "date": "2026-12-17",
+      "done": false,
+      "createdAt": "2026-12-14T12:23:28.789Z"
     }
   ],
   "skipped": [],
