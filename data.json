@@ -928,6 +928,16 @@
       "date": "2026-12-15",
       "done": false,
       "createdAt": "2026-12-14T12:21:54.764Z"
+    },
+    {
+      "id": "a6c9133e-f38f-404d-a691-26c192951b40",
+      "title": "45min EF",
+      "category": "course",
+      "importance": null,
+      "description": "",
+      "date": "2026-12-16",
+      "done": false,
+      "createdAt": "2026-12-14T12:22:12.383Z"
     }
   ],
   "skipped": [],
