@@ -722,39 +722,6 @@
       "createdAt": "2026-12-03T09:50:41.979Z"
     },
     {
-      "id": "2026-12-08|etirements",
-      "planKey": "2026-12-08|etirements",
-      "title": "Étirements",
-      "category": "etirements",
-      "description": "",
-      "date": "2026-12-08",
-      "importance": null,
-      "done": false,
-      "createdAt": "2026-12-08"
-    },
-    {
-      "id": "2026-12-09|etirements",
-      "planKey": "2026-12-09|etirements",
-      "title": "Étirements",
-      "category": "etirements",
-      "description": "",
-      "date": "2026-12-09",
-      "importance": null,
-      "done": false,
-      "createdAt": "2026-12-09"
-    },
-    {
-      "id": "2026-12-10|etirements",
-      "planKey": "2026-12-10|etirements",
-      "title": "Étirements",
-      "category": "etirements",
-      "description": "",
-      "date": "2026-12-10",
-      "importance": null,
-      "done": false,
-      "createdAt": "2026-12-10"
-    },
-    {
       "id": "2026-12-11|etirements",
       "planKey": "2026-12-11|etirements",
       "title": "Étirements",
@@ -805,7 +772,7 @@
       "importance": "faible",
       "description": "",
       "date": "2026-12-14",
-      "done": false,
+      "done": true,
       "createdAt": "2026-12-10T06:59:19.307Z"
     },
     {
@@ -918,6 +885,39 @@
       "date": "2026-12-13",
       "done": false,
       "createdAt": "2026-12-11T12:20:19.503Z"
+    },
+    {
+      "id": "2026-12-16|etirements",
+      "planKey": "2026-12-16|etirements",
+      "title": "Étirements",
+      "category": "etirements",
+      "description": "",
+      "date": "2026-12-16",
+      "importance": null,
+      "done": false,
+      "createdAt": "2026-12-16"
+    },
+    {
+      "id": "2026-12-17|etirements",
+      "planKey": "2026-12-17|etirements",
+      "title": "Étirements",
+      "category": "etirements",
+      "description": "",
+      "date": "2026-12-17",
+      "importance": null,
+      "done": false,
+      "createdAt": "2026-12-17"
+    },
+    {
+      "id": "2026-12-18|etirements",
+      "planKey": "2026-12-18|etirements",
+      "title": "Étirements",
+      "category": "etirements",
+      "description": "",
+      "date": "2026-12-18",
+      "importance": null,
+      "done": false,
+      "createdAt": "2026-12-18"
     }
   ],
   "skipped": [],
