@@ -1018,6 +1018,16 @@
       "date": "2026-12-17",
       "done": false,
       "createdAt": "2026-12-15T08:31:55.290Z"
+    },
+    {
+      "id": "e66b576f-2141-4064-a1be-a3701a6069fd",
+      "title": "Déménagement",
+      "category": "autres",
+      "importance": null,
+      "description": "",
+      "date": "2026-12-19",
+      "done": false,
+      "createdAt": "2026-12-15T08:32:43.545Z"
     }
   ],
   "skipped": [],
