@@ -1008,6 +1008,16 @@
       "date": "2026-12-15",
       "done": false,
       "createdAt": "2026-12-15T08:31:38.393Z"
+    },
+    {
+      "id": "1ad29b73-01a5-4f22-be9f-39a6a4a744cf",
+      "title": "Laver AirFryer",
+      "category": "autres",
+      "importance": null,
+      "description": "",
+      "date": "2026-12-17",
+      "done": false,
+      "createdAt": "2026-12-15T08:31:55.290Z"
     }
   ],
   "skipped": [],
