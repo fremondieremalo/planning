@@ -722,17 +722,6 @@
       "createdAt": "2026-12-03T09:50:41.979Z"
     },
     {
-      "id": "2026-12-11|etirements",
-      "planKey": "2026-12-11|etirements",
-      "title": "Étirements",
-      "category": "etirements",
-      "description": "",
-      "date": "2026-12-11",
-      "importance": null,
-      "done": false,
-      "createdAt": "2026-12-11"
-    },
-    {
       "id": "2026-12-12|etirements",
       "planKey": "2026-12-12|etirements",
       "title": "Étirements",
@@ -998,6 +987,27 @@
       "date": "2026-12-18",
       "done": false,
       "createdAt": "2026-12-14T12:24:51.354Z"
+    },
+    {
+      "id": "2026-12-19|etirements",
+      "planKey": "2026-12-19|etirements",
+      "title": "Étirements",
+      "category": "etirements",
+      "description": "",
+      "date": "2026-12-19",
+      "importance": null,
+      "done": false,
+      "createdAt": "2026-12-19"
+    },
+    {
+      "id": "19a3e65f-6757-41fc-b600-b2318ddfe838",
+      "title": "Lunettes",
+      "category": "autres",
+      "importance": null,
+      "description": "",
+      "date": "2026-12-15",
+      "done": false,
+      "createdAt": "2026-12-15T08:31:38.393Z"
     }
   ],
   "skipped": [],
