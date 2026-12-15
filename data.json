@@ -1028,6 +1028,16 @@
       "date": "2026-12-19",
       "done": false,
       "createdAt": "2026-12-15T08:32:43.545Z"
+    },
+    {
+      "id": "b0424b8c-6396-44b0-90ef-3b2055cc5689",
+      "title": "Chien",
+      "category": "autres",
+      "importance": null,
+      "description": "",
+      "date": "2026-12-19",
+      "done": false,
+      "createdAt": "2026-12-15T08:32:50.902Z"
     }
   ],
   "skipped": [],
