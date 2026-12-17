@@ -722,28 +722,6 @@
       "createdAt": "2026-12-03T09:50:41.979Z"
     },
     {
-      "id": "2026-12-12|etirements",
-      "planKey": "2026-12-12|etirements",
-      "title": "Étirements",
-      "category": "etirements",
-      "description": "",
-      "date": "2026-12-12",
-      "importance": null,
-      "done": false,
-      "createdAt": "2026-12-12"
-    },
-    {
-      "id": "2026-12-13|etirements",
-      "planKey": "2026-12-13|etirements",
-      "title": "Étirements",
-      "category": "etirements",
-      "description": "",
-      "date": "2026-12-13",
-      "importance": null,
-      "done": false,
-      "createdAt": "2026-12-13"
-    },
-    {
       "id": "2026-12-14|etirements",
       "planKey": "2026-12-14|etirements",
       "title": "Étirements",
@@ -975,7 +953,7 @@
       "importance": null,
       "description": "Développé couché\nBi-set : rowing + tirage bûcheron\nBi-set : développé militaire + élévations latérales\nBi-set : curl pupitre + curl brachial\nBi-set : dips + lever altéré",
       "date": "2026-12-17",
-      "done": false,
+      "done": true,
       "createdAt": "2026-12-14T12:24:32.435Z"
     },
     {
@@ -1038,6 +1016,28 @@
       "date": "2026-12-19",
       "done": false,
       "createdAt": "2026-12-15T08:32:50.902Z"
+    },
+    {
+      "id": "2026-12-20|etirements",
+      "planKey": "2026-12-20|etirements",
+      "title": "Étirements",
+      "category": "etirements",
+      "description": "",
+      "date": "2026-12-20",
+      "importance": null,
+      "done": false,
+      "createdAt": "2026-12-20"
+    },
+    {
+      "id": "2026-12-21|etirements",
+      "planKey": "2026-12-21|etirements",
+      "title": "Étirements",
+      "category": "etirements",
+      "description": "",
+      "date": "2026-12-21",
+      "importance": null,
+      "done": false,
+      "createdAt": "2026-12-21"
     }
   ],
   "skipped": [],
