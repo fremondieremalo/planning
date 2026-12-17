@@ -1038,6 +1038,16 @@
       "importance": null,
       "done": false,
       "createdAt": "2026-12-21"
+    },
+    {
+      "id": "3932c018-5dba-4894-b1b6-219ce9eb7f0f",
+      "title": "À faire",
+      "category": "autres",
+      "importance": null,
+      "description": "Sac (chargeur montre, chargeur tel, cadeaux)\nLaver airfryer\nAspirateur \nPoubelles \nPc \nChaussures course/vetements\nBaumes\nCadeaux Noël \nCalendrier",
+      "date": "2026-12-18",
+      "done": false,
+      "createdAt": "2026-12-17T21:22:21.753Z"
     }
   ],
   "skipped": [],
